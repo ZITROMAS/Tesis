@@ -1,0 +1,4 @@
+Browse Name,Node ID,Display Name
+QualifiedName(0:Server),i=2253,Server
+QualifiedName(2:DeviceSet),ns=2;i=5001,DeviceSet
+QualifiedName(3:plcASRS32),ns=3;s=PLC,plcASRS32
